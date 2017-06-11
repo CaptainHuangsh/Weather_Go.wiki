@@ -1,0 +1,1 @@
+用Android studio 2.3调度程序时提示“Installation failed with message Failed to establish session”错误，需要在在开发者选项里关闭MIUI优化！
